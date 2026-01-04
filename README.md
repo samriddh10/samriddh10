@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on Vyapar Vistar<br>I'm looking for placement opportunities as SDE<br>I'm currently a Full Stack Developer<br>Ask me about my Projects<br>Co-founder vyaparvistar.com
+I'm currently working at Vyapar Vistar<br>I'm looking for placement opportunities as SDE<br>I'm currently a Full Stack Developer<br>Ask me about my Projects<br>Co-founder vyaparvistar.com
 
 
 ## 🌐 Socials:
